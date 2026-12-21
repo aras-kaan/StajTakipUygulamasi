@@ -1,0 +1,2 @@
+Paket: 251101042_ArasKaanInan
+Icerik: SQL kurulum dosyasi, StajTakipUygulama Visual Studio kaynak klasoru, PDF rapor taslagi.
